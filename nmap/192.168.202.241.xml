@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?><nmaprun args="nmap -p 1-65535 -T4 -A -v 192.168.202.241" profile_name="Intense scan, all TCP ports" scanner="nmap" start="1782445541" startstr="Fri Jun 26 11:45:41 2026" version="7.99" xmloutputversion="1.04"><scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"></scaninfo><verbose level="1"></verbose><debugging level="0"></debugging><output type="interactive">Starting Nmap 7.99 ( https://nmap.org ) at 2026-06-26 11:45 +0800
+NSE: Loaded 158 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 11:45
+Completed NSE at 11:45, 0.00s elapsed
+Initiating NSE at 11:45
+Completed NSE at 11:45, 0.00s elapsed
+Initiating NSE at 11:45
+Completed NSE at 11:45, 0.00s elapsed
+Initiating ARP Ping Scan at 11:45
+Scanning 192.168.202.241 [1 port]
+Completed ARP Ping Scan at 11:45, 0.05s elapsed (1 total hosts)
+Initiating Parallel DNS resolution of 1 host. at 11:45
+Completed Parallel DNS resolution of 1 host. at 11:45, 0.51s elapsed
+Initiating SYN Stealth Scan at 11:45
+Scanning 192.168.202.241 [65535 ports]
+SYN Stealth Scan Timing: About 33.26% done; ETC: 11:47 (0:01:02 remaining)
+SYN Stealth Scan Timing: About 63.26% done; ETC: 11:47 (0:00:35 remaining)
+Completed SYN Stealth Scan at 11:47, 101.74s elapsed (65535 total ports)
+Initiating Service scan at 11:47
+Initiating OS detection (try #1) against 192.168.202.241
+Retrying OS detection (try #2) against 192.168.202.241
+NSE: Script scanning 192.168.202.241.
+Initiating NSE at 11:47
+Completed NSE at 11:47, 5.03s elapsed
+Initiating NSE at 11:47
+Completed NSE at 11:47, 0.00s elapsed
+Initiating NSE at 11:47
+Completed NSE at 11:47, 0.00s elapsed
+Nmap scan report for 192.168.202.241
+Host is up (0.014s latency).
+All 65535 scanned ports on 192.168.202.241 are in ignored states.
+Not shown: 65535 closed tcp ports (reset)
+MAC Address: BA:3D:33:3A:B2:FD (Unknown)
+Too many fingerprints match this host to give specific OS details
+Network Distance: 1 hop
+
+TRACEROUTE
+HOP RTT      ADDRESS
+1   14.37 ms 192.168.202.241
+
+NSE: Script Post-scanning.
+Initiating NSE at 11:47
+Completed NSE at 11:47, 0.00s elapsed
+Initiating NSE at 11:47
+Completed NSE at 11:47, 0.00s elapsed
+Initiating NSE at 11:47
+Completed NSE at 11:47, 0.00s elapsed
+Read data files from: C:\Program Files (x86)\Nmap
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 110.23 seconds
+           Raw packets sent: 66907 (2.945MB) | Rcvd: 65658 (2.627MB)
+</output><host comment=""><status state="up"></status><address addr="192.168.202.241" vendor="" addrtype="ipv4"></address><address addr="BA:3D:33:3A:B2:FD" vendor="" addrtype="mac"></address><hostnames></hostnames><ports><extraports count="65535" state="closed"></extraports></ports><os><portused state="closed" proto="tcp" portid="1"></portused><portused state="closed" proto="udp" portid="44101"></portused></os><uptime seconds="" lastboot=""></uptime><tcpsequence index="" difficulty="" values=""></tcpsequence><ipidsequence class="" values=""></ipidsequence><tcptssequence class="" values=""></tcptssequence><trace proto="" port=""><hop ttl="1" rtt="14.37" ipaddr="192.168.202.241" host=""></hop></trace></host><runstats><finished time="1782445651" timestr="Fri Jun 26 11:47:31 2026"></finished><hosts up="1" down="0" total="1"></hosts></runstats></nmaprun>
